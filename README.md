@@ -18,5 +18,5 @@ Here are some ideas to get you started:
 
 I build fast, lightweight web apps to make your daily tasks easier.
 
-- 🛠️ **[tools.ufozoo.com](https://tools.ufozoo.com)** — A collection of practical online developer tools.
+- 🛠️ **[ufozoo.com](https://ufozoo.com)** — A collection of practical online developer tools.
 - 🔖 **[start.ufozoo.com](https://start.ufozoo.com)** — A clean start page to organize your bookmarks.
